@@ -1,0 +1,80 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  margin: 0;
+  padding: 0;
+  background-color: #0f172a; /* Slate 900 */
+  color: #f8fafc; /* Slate 50 */
+  overflow: hidden; /* Lock viewport bounce */
+  -webkit-tap-highlight-color: transparent;
+}
+/* Custom Prism Dark-Theme Token Adaptations */
+code[class*="language-"],
+pre[class*="language-"] {
+  color: #cbd5e1; /* Slate 300 */
+}
+
+.token.comment,
+.token.prolog,
+.token.doctype,
+.token.cdata {
+  color: #64748b; /* Slate 500 */
+  font-style: italic;
+}
+
+.token.punctuation {
+  color: #94a3b8; /* Slate 400 */
+}
+
+.token.property,
+.token.tag,
+.token.boolean,
+.token.number,
+.token.constant,
+.token.symbol,
+.token.deleted {
+  color: #f43f5e; /* Rose 500 */
+}
+
+.token.selector,
+.token.attr-name,
+.token.string,
+.token.char,
+.token.builtin,
+.token.inserted {
+  color: #34d399; /* Emerald 400 */
+}
+
+.token.operator,
+.token.entity,
+.token.url,
+.language-css .style .token.string {
+  color: #38bdf8; /* Sky 400 */
+}
+
+.token.atrule,
+.token.attr-value,
+.token.keyword {
+  color: #fb7185; /* Rose 400 */
+}
+
+.token.function,
+.token.class-name {
+  color: #60a5fa; /* Blue 400 */
+}
+
+.token.regex,
+.token.important,
+.token.variable {
+  color: #fbbf24; /* Amber 400 */
+}
+
+/* Touch Scroll Isolation Rule Configuration Override */
+[contenteditable] {
+  outline: none;
+  /* Stops mobile selection magnifying bugs from breaking rendering layers */
+  -webkit-user-select: text;
+  user-select: text;
+}
